@@ -2,11 +2,11 @@
   "artifacts": {
     "AR-PROFILE": {
       "acceptance": {
-        "at": "2026-12-07T01:58:53.878713Z",
+        "at": "2026-12-07T08:42:53.034448Z",
         "decision": "accepted",
         "note": "",
         "outputs": {
-          "创作者决策/production-profile.jsonl": "7cf7e3587db6d966d5d8b13c19f86a01aa44ca38c054b947fa6529b3257e7d94"
+          "创作者决策/production-profile.jsonl": "f9dff74358f27015b32478f2e15ed0e08e5e73e8445c44a686b7a3d4ab30cc9e"
         }
       },
       "inputs": {},
@@ -15,19 +15,19 @@
       ],
       "owner": "short-drama",
       "review": null,
-      "updated_at": "2026-12-07T01:58:53.879710Z"
+      "updated_at": "2026-12-07T08:42:53.034448Z"
     }
   },
   "authority": {
     "/creator_authority/production_profile/choices": {
-      "decision": "创作者决策/production-profile.jsonl#CD-H3",
-      "set_at": "2026-12-07T01:58:54.064217Z",
-      "value_sha256": "7cf8f9635bc0ae62f3f0460689297fed5f994bbed5b946c67ad553969fc7de21"
+      "decision": "创作者决策/production-profile.jsonl#CD-MUSE-GENERAL",
+      "set_at": "2026-12-07T08:42:53.142292Z",
+      "value_sha256": "0ac773debafb5687f3fc845efb3ee6f8edda13fd8cb9fdd4616f976ee7e8378e"
     }
   },
   "last_action": "authority_set",
   "project_id": "SD-0CA4D129D82F",
   "project_layout_mode": "canonical",
   "schema_version": "2.0",
-  "updated_at": "2026-12-07T01:58:54.064217Z"
+  "updated_at": "2026-12-07T08:42:53.142292Z"
 }
