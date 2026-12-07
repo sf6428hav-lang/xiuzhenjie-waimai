@@ -81,6 +81,8 @@
 - `short-drama.json` & `.short-drama/state.json` & `创作者决策/production-profile.jsonl`（**已锁定**：title=我在修真界送外卖，aspect_ratio=9:16，target_video_model=`minimax-h3`（4–15s）；语速/单集时长待确认）
 - `剧集/EP001/剧本.md`（**已定版**，与 `01_剧本/第01集.md` 逐字对齐）
 - `剧集/EP001/视觉设定.md`（**已完成阶段二盘点**，已通过 `creator_markdown_check.py --partial` 核验）
+- `剧集/EP001/分镜.md` & `04_分镜制作/第01集/第01集_分镜表.md`（**已完成阶段三**，共 23 镜，100% 覆盖第 01 集原剧本）
+- `剧集/EP001/图片提示词.md` & `05_图片提示词/关键帧提示词/第01集_GPT生图清单.md`（**已完成阶段四**，已通过 `creator_markdown_check.py --partial` 核验）
 
 ## 五、当前缺失原始参考素材与待确认清单
 
